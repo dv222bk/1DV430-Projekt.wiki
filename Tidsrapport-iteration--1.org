@@ -4,3 +4,6 @@
 |-1 - Projektvisionen påbörjas   |Bakgrund/problembeskrivning & tekniker      |Klar       |6          |4          |
 |-1 - Läsa tre post-mortems      |Läsa post-mortems från föredetta elever     |Klar       |2          |1          |
 |-1 - Strukturera projektets wiki|Skapa struktur och sidor för projektets wiki|Klar       |1          |2          |
+|                                |                                            |Summa      |9          |7          |
+|                                |                |Tid sedan föregående iteration         |0          |0          |
+|                                |                        |Tid totalt i projektet         |9          |7          |
