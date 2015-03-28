@@ -1,12 +1,12 @@
 * Postmortem - Slutrapport
-* [Projektvision](../Projektvision)
+* [Projektvision](Projektvision)
 * Kravspecifikation (Project Backlog)
 * Projektplan (frivillig)
 * Risklista (frivillig)
 * Ordlista (frivillig)
 
 ## Iterationsplaner (Sprint Backlogs)
-* [Iteration 0](../Iterationsplan-0)
+* [Iteration 0](Iterationsplan-0)
 * Iteration 1
 * Iteration 2
 * Iteration 3
