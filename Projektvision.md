@@ -38,6 +38,9 @@ I mitt projekt har jag inte tänkt använda mig av en karta som karaktären går
 * En användare skall kunna se en lista med dennes föredetta karaktärer.
 * Ett system som motverkar "den som klickar mest vinner" problemet skall finnas (Limitera hur mycket användaren kan spela på en gång).
 
+**Övriga krav**
+* Stridssystemet skall skrivas i C# och enhetstestas.
+
 ### Extra krav
 I mån av tid så kan följande funktionalitet implementeras. Dessa krav är inte nödvändiga utan kommer enbart att genomföras om det visar sig att det finns tid över till dom.
 * En användare skall kunna utmana en annan användares karaktär.
