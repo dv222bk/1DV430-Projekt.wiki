@@ -45,5 +45,3 @@ I mån av tid så kan följande funktionalitet implementeras. Dessa krav är int
 
 ## Tekniker
 Projektet kommer använda sig av HTML5, ASP.NET Webforms och C# för organisation och logik för webbsidorna. MS SQL kommer att användas som databas. Javascript och CSS kommer att användas för webbplatsens grafiska delar och presentation. I övrigt kommer enhetstest för C# att tillämpas där det är relevant (i stridssystemet till exempel) samt att AJAX i någon form antagligen kommer tillämpas för kommunikationen mellan användare. Det är inte helt omöjligt att JQuery eller liknande ramverk kommer användas för javascript.
-
-_Daniel Vedin (dv222bk), WP14 1DV430_
