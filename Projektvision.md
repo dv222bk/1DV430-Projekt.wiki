@@ -1,5 +1,5 @@
 ## Bakgrund och problembeskrivning
-Projektet avser skapa ett slags community på webben där användare kan skapa och utveckla karaktärer som de sedan kan slåss mot varandra med. Det skall även finnas icke-användar karaktärer som det går att slåss med. Kommunikationen mellan användarna sköts genom en global chat. Dom bästa karaktärerna skrivs ut på en leaderboard under diverse rubriker så som "Högst level", "Starkast" och liknande. Strider är textbaserade (ingen grafik) och sköts automatiskt när båda användarna väljer att slåss mot den andre. Den som vinner beror dels på tur och dels på karaktärerns egenskaper. Webbplatsen skall även tillgodose en slags marknadsplats där karaktärerna kan köpa utrustning som de kan använda i strid, "pengar" till dessa skall fås genom att vinna strider.
+Projektet avser skapa ett slags community på webben där användare kan skapa och utveckla karaktärer som de sedan kan slåss med. Det skall finnas icke-användar karaktärer som det går att slåss med. Kommunikationen mellan användarna sköts genom en global chat. Dom bästa karaktärerna skrivs ut på en leaderboard under diverse rubriker så som "Högst level", "Starkast" och liknande. Strider är textbaserade (ingen grafik) och sköts automatiskt. Den som vinner beror dels på tur och dels på karaktärerns egenskaper. Webbplatsen skall även tillgodose en slags marknadsplats där karaktärerna kan köpa utrustning som de kan använda i strid, "pengar" (guld) till dessa skall fås genom att vinna strider.
 
 Spelet/Communityt vänder sig till användare som gillar fantasy, rollspel och spel i allmänhet, gissningsvis män/kvinnor i åldrarna 13-25. Det utesluter dock inte personer i andra åldrar.
 
@@ -21,5 +21,29 @@ Setraks starka sidor ligger i speldjupet. Det finns otroligt många hemligheter 
 
 I mitt projekt har jag inte tänkt använda mig av en karta som karaktären går runt på. Den lilla tid jag spelade Setrak så upplevde jag att spelet från tid till tid kunde upplevas som förvirrande för en nybörjare. Jag vill undvika det så långt som möjligt och istället skapa ett så enkelt men engagerande och roligt spel som möjligt som fler kan spela. Om man ska göra jämförelser till spel som också tänker på liknande sett så skulle man kunna jämföra "Magic the Gathering" och "Hearthstone", två kortspel. Hearthstone anses av många vara en enklare version av Magic the Gathering men fick snabbt en väldigt stor spelarbas. Genom att fokusera på funktioner och idéer som är lättare för någon att bara sätta sig ner och använda, utan att ta bort speldjupet och känslan av att man blir bättre, så kan man skapa ett spel som vänder sig till fler.
 
+### Baskrav
+* Webbplatsen skall ha en framsida med information om webbplatsen.
+* Webbplatsen skall visa en leaderboard med de bästa karaktärerna i olika kategorier.
+* Webbplatsen skall vara responsivt designad och därmed även fungera för mobilanvändare.
+* En användare skall kunna logga in på sidan med en unik användare.
+
+**Följande gäller enbart när användaren är inloggad:**
+* En användare skall kunna skapa en karaktär.
+* En användare kan bara ha en karaktär åt gången.
+* En användare skall kunna ta bort sin karaktär.
+* En användare skall kunna utmana förprogrammerade monster till strid och vinna guld.
+* En användare skall kunna köpa, sälja och använda utrsutning (vapen, rustning och etc).
+* En användare skall kunna kommunicera med andra användare genom en chat.
+* Om en karaktär tar tillräckligt mycket skada skall denna dö och raderas.
+* En användare skall kunna se en lista med dennes föredetta karaktärer.
+* Ett system som motverkar "den som klickar mest vinner" problemet skall finnas (Limitera hur mycket användaren kan spela på en gång).
+
+### Extra krav
+I mån av tid så kan följande funktionalitet implementeras. Dessa krav är inte nödvändiga utan kommer enbart att genomföras om det visar sig att det finns tid över till dom.
+* En användare skall kunna utmana en annan användares karaktär.
+* En användare skall kunna skicka privata meddelanden till andra användare.
+
 ## Tekniker
 Projektet kommer använda sig av HTML5, ASP.NET Webforms och C# för organisation och logik för webbsidorna. MS SQL kommer att användas som databas. Javascript och CSS kommer att användas för webbplatsens grafiska delar och presentation. I övrigt kommer enhetstest för C# att tillämpas där det är relevant (i stridssystemet till exempel) samt att AJAX i någon form antagligen kommer tillämpas för kommunikationen mellan användare. Det är inte helt omöjligt att JQuery eller liknande ramverk kommer användas för javascript.
+
+_Daniel Vedin (dv222bk), WP14 1DV430_
