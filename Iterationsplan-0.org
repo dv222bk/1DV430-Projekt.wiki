@@ -3,7 +3,7 @@
 Jag befinner mig just nu i Kina och därför har arbetet med den förra iterationen (och denna också, då jag fortfarande kommer befinna mig i Kina) känts jobbigt. Jag har tagit mig tid från mitt huvudsakliga syfte med min resa för att skriva en del av projektvisionen. Jag gillar det jag har kommit fram till men det är fortfarande i ett tidigt stadie. Förhoppningsvis så har jag inte tagit i för mycket utan har möjlighet att leverera en 100% klar produkt. Jag har försökt anpassa mig i storlek efter de tre post-mortis rapporterna jag läst från tidigare års elever men det är som sagt svårt att uppskatta.
 
 *** Tidsrapport
-[[tidsrapport-iteration--1][Tidsrapport för iteration -1]]
+[[tidsrapport-iteration-minus1][Tidsrapport för iteration -1]]
 
 *** Mål
 Syftet med denna iterationen är att fortsätta förbereda arbetet med webbplatsen.
