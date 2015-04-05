@@ -3,7 +3,7 @@
 * [Kravspecifikation (Project Backlog)](Kravspecifikation-(Project-Backlog))
 * Projektplan (frivillig)
 * Risklista (frivillig)
-* Ordlista (frivillig)
+* [Ordlista](Ordlista)
 
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration 0](Iterationsplan-0)
