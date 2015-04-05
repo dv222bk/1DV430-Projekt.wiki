@@ -1,0 +1,23 @@
+** Iterationsplan v15
+*** Analys av föregående iteration
+Den här veckan har jag inte gjort jätte mycket arbete. Min resa till Kina har hållt mig upptagen. Jag har ändå lyckats ta mig tid till att skriva projektvisionen, vilket kanske inte verkar vara mycket men på semestern tycker åtminstone jag att det är en någolunda prestation. Jag planerar att jobba mycket mer nästa vecka då jag kommer hem sent på tisdagen. Om jag lyckas med mina mål för nästa vecka eller inte vet vi först då men jag ska kämpa för att komma ikapp!
+
+*** Tidsrapport
+[[tidsrapport-iteration-0][Tidsrapport för iteration 0]]
+
+*** Mål
+Syftet med denna iteration är, för det första, att komma ikapp med det som inte gjordes förra iterationen. För det andra ska mer arbete med dokumentationen göras, gås igenom och förbättras. Testspecifikation, testrapport och etc ska planeras och skrivas. Vidare ska jag börja smått med att planera och implementera delar av databasen.
+
+|Krav                            |Uppgift                                 |Status     |Skattad tid|Verklig tid|
+|--------------------------------|----------------------------------------|-----------|-----------|-----------|
+|0 - Kravspecifikationen påbörjas|En del av kravspecifikationen skrivs    |Ej påbörjad|3          |           |
+|0 - Implementationen påbörjas   |Teknik undersöks, prototyp(er) skapas   |Ej påbörjad|10         |           |
+|1 - Kravspecifikationen klar    |Hela kravspecifikationen har skrivits   |Ej påbörjad|3          |           |
+|1 - Högriskkrav skrivs          |Högriskkrav skrivs                      |Ej påbörjad|2          |           |
+|1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs   |Ej påbörjad|5          |           |
+|1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs       |Ej påbörjad|5          |           |
+|1 - Finslipning dokumentation   |Dokumentationen finslipas               |Ej påbörjad|1          |           |
+|1 - Implementationen fortsätter |Planera & påbörja imp. Databas          |Ej påbörjad|15         |           |
+|                                |                                        |Summa      |44         |           |
+|                                |                |Tid sedan föregående iteration     |25         |9          |
+|                                |                        |Tid totalt i projektet     |69         |           |
