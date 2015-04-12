@@ -8,7 +8,7 @@
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration 0](Iterationsplan-0)
 * [Iteration 1](Iterationsplan-1)
-* Iteration 2
+* [Iteration 2](Iterationsplan-2)
 * Iteration 3
 * Iteration 4
 * Iteration 5
@@ -20,7 +20,7 @@
 * Sammanställning av tidsrapporter
 * [Tidsrapport Iteration -1](Tidsrapport-iteration-minus1)
 * [Tidsrapport Iteration 0](Tidsrapport-iteration-0)
-* Tidsrapport Iteration 1
+* [Tidsrapport Iteration 1](Tidsrapport-iteration-1)
 * Tidsrapport Iteration 2
 * Tidsrapport Iteration 3
 * Tidsrapport Iteration 4
