@@ -1,0 +1,26 @@
+** Iterationsplan v16
+*** Analys av föregående iteration
+Jag har tyvärr inte gjort något arbete den här veckan heller. Jag har behövt fokusera på de obligatoriska uppgifterna som går samtidigt i grannkursen Gränssnittsutveckling. Jag spår att jag kommer få gjort, och förhoppningsvis komma ikapp i projektet nästa vecka.
+
+*** Tidsrapport
+[[tidsrapport-iteration-1][Tidsrapport för iteration 1]]
+
+*** Mål
+Syftet med denna iteration är, för det första, att komma ikapp med det som inte gjordes förra & förrförra iterationen. För det andra vill jag hinna implementera delar av applikationen.
+
+|Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
+|--------------------------------|---------------------------------------|-----------|-----------|-----------|
+|0 - Kravspecifikationen påbörjas|En del av kravspecifikationen skrivs   |Ej påbörjad|3          |           |
+|0 - Implementationen påbörjas   |Teknik undersöks, prototyp(er) skapas  |Ej påbörjad|10         |           |
+|1 - Kravspecifikationen klar    |Hela kravspecifikationen har skrivits  |Ej påbörjad|3          |           |
+|1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Ej påbörjad|2          |           |
+|1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Ej påbörjad|5          |           |
+|1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
+|1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
+|1 - Implementationen fortsätter |Planera & påbörja imp. Databas         |Ej påbörjad|15         |           |
+|2 - Skapa ASP.NET Grund         |Skapa en grund för webbapplikationen   |Ej påbörjad|15         |           |
+|2 - Karaktärsidan               |Gör en första version av karaktärsidan |Ej påbörjad|15         |           |
+|2 - Påbörja stridssystem        |Påbörja arbetet med ett stridssystem   |Ej påbörjad|15         |           |
+|                                |                                       |Summa      |89         |           |
+|                                |                |Tid sedan föregående iteration    |69         |9          |
+|                                |                        |Tid totalt i projektet    |158        |           |
