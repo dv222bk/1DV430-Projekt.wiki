@@ -37,4 +37,5 @@
 * Källkod
 * Körbar version av applikationen
 * Arkitektur och systemdesign
+* Databasstruktur
 * Demonstrationsfilm
