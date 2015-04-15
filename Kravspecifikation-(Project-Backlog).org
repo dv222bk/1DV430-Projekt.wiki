@@ -26,10 +26,10 @@
 |15|Skapa karaktärssida                    |2   |ASP.NET      |Ej påbörjat|
 |16|Implementera stridssystem              |2   |ASP.NET      |Ej påbörjat|
 |17|Implementera inloggning                |2   |ASP.NET      |Ej påbörjat|
-|18|Implementera chat funktion             |2   |ASP.NET      |Ej påbörjat|
-|19|Skapa leaderboard                      |3   |ASP.NET      |Ej påbörjat|
+|18|Implementera chat funktion             |3   |ASP.NET      |Ej påbörjat|
+|19|Skapa leaderboard                      |4   |ASP.NET      |Ej påbörjat|
 |20|Skapa CSS för applikationen            |2   |CSS          |Ej påbörjat|
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Pågående   |
 |22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Pågående   |
 |23|Skapa demonstrationfilm                |2   |Dokumentation|Ej påbörjat|
-|24|Skapa torgfunktionalitet               |3   |ASP.NET      |Ej påbörjat|
+|24|Skapa torgfunktionalitet               |4   |ASP.NET      |Ej påbörjat|
