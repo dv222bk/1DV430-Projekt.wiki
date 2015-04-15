@@ -10,7 +10,7 @@
 |ID|Beskrivning                            |Prio|Kategori     |Status     |
 |--|---------------------------------------|----|-------------|-----------|
 |1 |Skapa och underhålla wiki för projektet|1   |Dokumentation|Pågående   |
-|2 |Skriva projektvision                   |1   |Dokumentation|Avklarad   |
+|2 |Skapa och underhålla projektvisionen   |1   |Dokumentation|Pågående   |
 |3 |Skapa och underhålla kravspecifikation |1   |Dokumentation|Pågående   |
 |4 |Skapa och underhålla en ordlista       |5   |Dokumentation|Pågående   |
 |5 |Undersök tekniker                      |1   |Dokumentation|Ej påbörjat|
