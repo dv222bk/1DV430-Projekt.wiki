@@ -21,15 +21,15 @@
 |10|Skapa Databasstrukturprototyp          |2   |Databasen    |Ej påbörjat|
 |11|Implementera Databasstruktur           |2   |Databasen    |Ej påbörjat|
 |12|Färdigställ databasen                  |2   |Databasen    |Ej påbörjat|
-|13|Skapa ASP.NET grund                    |2   |ASP.NET      |Ej påbörjat|
-|14|Skapa applikationens framsida          |2   |ASP.NET      |Ej påbörjat|
-|15|Skapa karaktärssida                    |2   |ASP.NET      |Ej påbörjat|
-|16|Implementera stridssystem              |2   |ASP.NET      |Ej påbörjat|
-|17|Implementera inloggning                |2   |ASP.NET      |Ej påbörjat|
-|18|Implementera chat funktion             |3   |ASP.NET      |Ej påbörjat|
-|19|Skapa leaderboard                      |4   |ASP.NET      |Ej påbörjat|
-|20|Skapa CSS för applikationen            |2   |CSS          |Ej påbörjat|
+|13|Skapa ASP.NET grund                    |2   |Programmering|Ej påbörjat|
+|14|Skapa applikationens framsida          |2   |Programmering|Ej påbörjat|
+|15|Skapa karaktärssida                    |2   |Programmering|Ej påbörjat|
+|16|Implementera stridssystem              |2   |Programmering|Ej påbörjat|
+|17|Implementera inloggning                |2   |Programmering|Ej påbörjat|
+|18|Implementera chat funktion             |3   |Programmering|Ej påbörjat|
+|19|Skapa leaderboard                      |4   |Programmering|Ej påbörjat|
+|20|Skapa CSS för applikationen            |2   |Programmering|Ej påbörjat|
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Pågående   |
 |22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Pågående   |
 |23|Skapa demonstrationfilm                |2   |Dokumentation|Ej påbörjat|
-|24|Skapa torgfunktionalitet               |4   |ASP.NET      |Ej påbörjat|
+|24|Skapa torgfunktionalitet               |4   |Programmering|Ej påbörjat|
