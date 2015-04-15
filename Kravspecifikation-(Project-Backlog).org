@@ -31,5 +31,6 @@
 |20|Skapa CSS för applikationen            |2   |Programmering|Ej påbörjat|
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Pågående   |
 |22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Pågående   |
-|23|Skapa demonstrationfilm                |2   |Dokumentation|Ej påbörjat|
+|23|Skapa demonstrationsfilm               |2   |Dokumentation|Ej påbörjat|
 |24|Skapa torgfunktionalitet               |4   |Programmering|Ej påbörjat|
+|25|Genomföra enhetstester                 |2   |Programmering|Ej påbörjat|
