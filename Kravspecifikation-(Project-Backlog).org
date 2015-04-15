@@ -1,9 +1,9 @@
 Prio beskrivning:
-1 - Sköts kontinuerligt.
-2 - Grundkrav för att applikationen skall fungera/dokumentationen skall bli fullständig.
-3 - Strax under grundkrav och skall helst även avklaras så fort som möjligt.
-4 - Extra funktionalitet som helst skall avklaras för att upplevelsen skall bli optimal.
-5 - Extra funktionalitet som inte behöver avklaras om det inte finns tid över.
+1. - Sköts kontinuerligt.
+2. - Grundkrav för att applikationen skall fungera/dokumentationen skall bli fullständig.
+3. - Strax under grundkrav och skall helst även avklaras så fort som möjligt.
+4. - Extra funktionalitet som helst skall avklaras för att upplevelsen skall bli optimal.
+5. - Extra funktionalitet som inte behöver avklaras om det inte finns tid över.
 
 |ID|Beskrivning                            |Prio|Kategori     |Status     |
 |--|---------------------------------------|----|-------------|-----------|
