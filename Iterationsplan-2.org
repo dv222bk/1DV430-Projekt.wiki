@@ -11,7 +11,7 @@ Syftet med denna iteration är, för det första, att komma ikapp med det som in
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
 |0 - Kravspecifikationen påbörjas|En del av kravspecifikationen skrivs   |Avklarad   |3          |1          |
-|0 - Implementationen påbörjas   |Teknik undersöks, prototyp(er) skapas  |Ej påbörjad|10         |           |
+|0 - Implementationen påbörjas   |Teknik undersöks, prototyp(er) skapas  |Avklarad   |10         |3          |
 |1 - Kravspecifikationen klar    |Hela kravspecifikationen har skrivits  |Avklarad   |3          |1          |
 |1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Ej påbörjad|2          |           |
 |1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Ej påbörjad|5          |           |
