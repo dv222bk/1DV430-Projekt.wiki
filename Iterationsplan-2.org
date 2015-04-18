@@ -17,7 +17,7 @@ Syftet med denna iteration är, för det första, att komma ikapp med det som in
 |1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Ej påbörjad|5          |           |
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
-|1 - Implementationen fortsätter |Planera & påbörja imp. Databas         |Ej påbörjad|15         |           |
+|1 - Implementationen fortsätter |Planera & påbörja imp. Databas         |Avklarad   |15         |5          |
 |2 - Databasen                   |Färdigställ databasen                  |Ej påbörjad|15         |           |
 |2 - Skapa ASP.NET Grund         |Skapa en grund för webbapplikationen   |Ej påbörjad|15         |           |
 |2 - Karaktärsidan               |Gör en första version av karaktärsidan |Ej påbörjad|15         |           |
