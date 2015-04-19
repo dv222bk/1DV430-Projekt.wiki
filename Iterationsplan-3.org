@@ -1,12 +1,14 @@
 ** Iterationsplan v17
 *** Analys av föregående iteration
-Jag har tyvärr inte gjort något arbete den här veckan heller. Jag har behövt fokusera på de obligatoriska uppgifterna som går samtidigt i grannkursen Gränssnittsutveckling. Jag spår att jag kommer få gjort, och förhoppningsvis komma ikapp i projektet nästa vecka.
+Den här veckan har jag börjat lite smått med arbete. Jag har skrivit kravspecifikation och påbörjat arbetet med webbplatsen. Jag har implementerat en databasstruktur och har påbörjat arbetet med databasens stored procedures och liknande. Jag har även skapat en bas för webbplatsen.
+
+Jag stötte på lite problem när jag skulle skriva högriskkrav, testspecifikation, systemtest och testrapport. Jag är nämligen lite osäker på vad det här faktiskt är, jag har därför tänkt att besöka nästa handledartillfälle för att få hjälp med det här.
 
 *** Tidsrapport
 [[tidsrapport-iteration-2][Tidsrapport för iteration 2]]
 
 *** Mål
-Syftet med denna iteration är, för det första, att komma ikapp med det som inte gjordes förra & förrförra iterationen. För det andra vill jag hinna implementera delar av applikationen.
+Syftet med denna iteration är fortfarande att komma ikapp med det som redan borde har gjorts. Förutom det har jag dessutom de nya uppgifterna som skall vara färdiga i den här iterationen. Nu när jag väl har börjat jobba är jag dock mindre stressad än tidigare och jag ser det positivt. Jag tror kanske inte jag kommer komma ikapp riktigt den här iterationen heller men jag hoppas komma en bra bit på vägen.
 
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
