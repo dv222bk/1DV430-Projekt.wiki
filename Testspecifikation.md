@@ -21,7 +21,7 @@ En kombattant ger upp striden ifall:
 
 Därefter är attacken slut och nästa kombattant i listan gör sin attack på samma sätt. Rundan tar slut efter att alla kombattanter i listan har attackerat minst en gång eller gett upp striden. Därefter börjar nästa runda. Striden avslutas när det bara finns kombattanter kvar i ett lag.
 
-**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten, bestående av guld. Vinstpotten bestäms innan strid och kan till exempel vara guldmynt eller vissa fall även utrustning.
+**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten bestäms innan strid och kan till exempel vara guldmynt eller vissa fall även utrustning.
 
 **Övrigt -** Under hela striden skall en stridslogg skrivas. Stridsloggen skall på ett beskrivande sett beskriva vad som sker i striden. Information om vem som skadades i en attack och hur mycket sparas separat.
 
