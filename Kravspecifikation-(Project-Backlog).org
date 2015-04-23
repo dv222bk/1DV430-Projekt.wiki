@@ -20,13 +20,13 @@
 |9 |Skriva systemtest & testrapport        |1   |Dokumentation|Ej påbörjat|
 |10|Skapa Databasstrukturprototyp          |2   |Databasen    |Avklarad   |
 |11|Implementera Databasstruktur           |2   |Databasen    |Avklarad   |
-|12|Färdigställ databasen                  |2   |Databasen    |Ej påbörjat|
-|13|Skapa ASP.NET grund                    |2   |Programmering|Ej påbörjat|
+|12|Färdigställ databasen                  |2   |Databasen    |Avklarad   |
+|13|Skapa ASP.NET grund                    |2   |Programmering|Avklarad   |
 |14|Skapa applikationens framsida          |2   |Programmering|Ej påbörjat|
 |15|Skapa karaktärssida                    |2   |Programmering|Ej påbörjat|
 |16|Implementera stridssystem              |2   |Programmering|Ej påbörjat|
 |17|Implementera inloggning                |2   |Programmering|Ej påbörjat|
-|18|Implementera chat funktion             |3   |Programmering|Ej påbörjat|
+|18|Implementera chattfunktion             |3   |Programmering|Ej påbörjat|
 |19|Skapa leaderboard                      |4   |Programmering|Ej påbörjat|
 |20|Skapa CSS för applikationen            |2   |Programmering|Ej påbörjat|
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Pågående   |
