@@ -5,7 +5,7 @@ Spelet/Communityt vänder sig till användare som gillar fantasy, rollspel och s
 
 I framtiden, utanför projektets ramar, kan det tänka sig att fler funktioner för webbplatsen läggs till. Projektet avser endast skapa ett fungerande grund-community. Det är därför viktigt att webbplatsen byggs på ett sådant sätt att detta är möjligt.
 
-Spelets namn skall vara "Bellator Tabernae" som betyder "Slagsmåls taverna" på latin. 
+Spelets namn skall vara "Bellator Tabernae" som betyder 'slagsmåls taverna' på latin. 
 
 ## Marknad
 ### Liknande applikationer
