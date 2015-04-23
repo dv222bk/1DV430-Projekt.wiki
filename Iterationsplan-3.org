@@ -13,7 +13,7 @@ Syftet med denna iteration är fortfarande att komma ikapp med det som redan bor
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
 |1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Ej påbörjad|2          |           |
-|1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Ej påbörjad|5          |           |
+|1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Ej påbörjad|5          |3          |
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
 |2 - Databasen                   |Färdigställ databasen                  |Avklarad   |12         |5          |
