@@ -1,0 +1,30 @@
+Det som skall testas i applikationen är stridssystemet. Nedan följer en beskrivning av hur stridssystemet skall fungera.
+
+**Inför strid -** Ett obegränsat antal kombattanter skall kunna strida mot varandra i ett obegränsat antal lag. Kombattanter i samma lag kan inte attackera varandra.
+
+**Strid: Runda -** En strid består av flera rundor. Under varje runda så får var och en av kombattanterna slåss mot varandra. Turordningen bestäms genom att varje kombattant tilldelas ett nummer mellan 0 till och med kombattantens snabbhet. Högre nummer ger högre turordning. Kombattanten får en extra attack per runda för varje gång dess snabbhet kan delas med 30, dock alltid minst en gång. Det betyder att när kombattanten har 60 eller mer i snabbhet så kan den slåss två gånger per runda.
+
+**Strid: Attack -** När turordning har bestämts så anfaller den första kombattanten (anfallaren) en slumpvis vald annan kombattant (försvararen) från ett annat lag än dess eget. Först bestäms slumpvis ifall attacken är hård eller lätt. En hård attack undviks av försvararen och en lätt attack blockeras. Anfallaren använder alltid sin snabbhet + träffsäkerhet vid attack och försvararen använder alltid snabbhet + undvika när den undviker och träffsäkerhet + undvika när den blockerar. Både anfallaren och och försvararen tilldelas nummer mellan hälften av det minsta av sina två värden och summan av de båda värdena. Om den högre summan är mer än 1.5 gånger så stor som den lägre summan räknas den högre summan enbart som om den vore 1.5 gånger så stor.
+
+Om siffran anfallaren får är högre än försvararen träffar attacken. Om siffran anfallaren får är lägre undviker/blockerar försvararen attacken. Om siffran anfallaren får är hälften så stor som försvararens siffra eller mindre så missar attacken.
+
+Därefter, om attacken träffar försvararen, så tilldelas försvararen skada. Skadan beräknas genom anfallarens vapenskada + dennes styrka / 2. Skadan minskas med försvararens rustning + dennes styrka / 4. Om skada tilldelas kan skadan inte vara mindre än 1.
+
+**Strid: Motattack -** Om attacken undviks/blockeras får anfallaren en ny chans att attackera, en så kallad "motattack". Anfallaren får då ett nytt nummer med hjälp av träffsäkerhet + undvika. Försvararen använder då sin snabbhet + undvika för att undvika den här attacken. En siffra för både anfallaren och försvararen tilldelas precis som vid en vanlig attack. Om den första attacken missar sitt mål så får istället försvararen en chans att göra en motattack mot anfallaren. Både försvararen och anfallaren använder då in träffsäkerhet + undvika. En motattack gör hälften av skadan en vanlig attack skulle gjort.
+
+**Strid: Efter attack-** Efter att anfallarens attack är slutförd så förlorar alla som var inblandade i striden 1 uthållighetspoäng. Därefter så görs en koll ifall någon i attacken ger upp striden. 
+
+En kombattant ger upp striden ifall:
+1. Kombattanten får slut på uthållighetspoäng
+2. Kombattanten har mindre än 15% hälsa kvar
+3. Kombattanten dör (får slut på livspoäng)
+
+Därefter är attacken slut och nästa kombattant i listan gör sin attack på samma sätt. Rundan tar slut efter att alla kombattanter i listan har attackerat minst en gång eller gett upp striden. Därefter börjar nästa runda. Striden avslutas när det bara finns kombattanter kvar i ett lag.
+
+**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten, bestående av guld. Vinstpotten bestäms innan strid och kan till exempel vara guldmynt eller vissa fall även utrustning.
+
+**Övrigt -** Under hela striden skall en stridslogg skrivas. Stridsloggen skall på ett beskrivande sett beskriva vad som sker i striden. Information om vem som skadades i en attack och hur mycket sparas separat.
+
+Ett inlägg i stridsloggen som beskriver en attack med motattack skulle till exempel kunna vara: "Kalle svingar sitt svärd i en vid båge mot Svens riktning men Sven lyckas undvika attacken. Kalle var dock beredd på det och försöker attackera Sven igen, och lyckas! Sven skadas hårt". 
+
+Om en motattack misslyckas skrivs den inte med i stridsloggen alls. 
