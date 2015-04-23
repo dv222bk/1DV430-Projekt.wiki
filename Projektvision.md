@@ -5,6 +5,8 @@ Spelet/Communityt vänder sig till användare som gillar fantasy, rollspel och s
 
 I framtiden, utanför projektets ramar, kan det tänka sig att fler funktioner för webbplatsen läggs till. Projektet avser endast skapa ett fungerande grund-community. Det är därför viktigt att webbplatsen byggs på ett sådant sätt att detta är möjligt.
 
+Spelets namn skall vara "Bellator Tabernae" som betyder "Slagsmåls taverna" på latin. 
+
 ## Marknad
 ### Liknande applikationer
 **Arenan.com** - Skapades år 2001 och hade på sin höjd över 20000 aktiva medlemmar. Då sådana här typer av communities var nya vid den här tiden spred sig ryktet om Arenan från mun till mun. Arenan är fortfarande en aktiv tjänst idag men med mycket mindre medlemmar (i skrivandets stund är 250 personer inloggade). Vad är då anledningen till att Arenan har tappat så många medlemmar, förutom tidsaspekten?
