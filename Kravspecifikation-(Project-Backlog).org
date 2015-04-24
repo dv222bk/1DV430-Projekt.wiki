@@ -35,3 +35,4 @@
 |24|Skapa torgfunktionalitet               |4   |Programmering|Ej påbörjat|
 |25|Genomföra enhetstester                 |2   |Programmering|Ej påbörjat|
 |26|Fyll databasen med data                |2   |Databasen    |Ej påbörjat|
+|27|Koppla upp appen mot databasen         |2   |Programmering|Ej påbörjat|
