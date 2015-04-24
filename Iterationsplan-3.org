@@ -25,7 +25,7 @@ Syftet med denna iteration är fortfarande att komma ikapp med det som redan bor
 |3 - Skapa login-funktion        |Användare ska kunna logga in på sidan  |Ej påbörjad|15         |           |
 |3 - Implementera stridssystemet |Påbörja implementationen av stridssys. |Ej påbörjad|15         |           |
 |3 - Koppla upp appen            |Koppla upp appen mot databasen         |Pågående   |5          |1.5        |
-|3 - Arbeta mer på databasen     |Lägg till SPs som glömts bort innan    |Pågående   |1          |           |
+|3 - Arbeta mer på databasen     |Lägg till SPs som glömts bort innan    |Pågående   |1          |0.5        |
 |                                |                                       |Summa      |100        |           |
 |                                |                |Tid sedan föregående iteration    |158        |24         |
 |                                |                        |Tid totalt i projektet    |258        |           |
