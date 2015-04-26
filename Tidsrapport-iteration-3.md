@@ -1,6 +1,6 @@
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
-|1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Pågående   |2          |1          |
+|1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Påbörjad   |2          |1          |
 |1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Avklarad   |5          |3          |
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
