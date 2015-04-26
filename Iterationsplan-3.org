@@ -12,7 +12,7 @@ Syftet med denna iteration är fortfarande att komma ikapp med det som redan bor
 
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
-|1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Ej påbörjad|2          |           |
+|1 - Högriskkrav skrivs          |Högriskkrav skrivs                     |Påbörjad   |2          |1          |
 |1 - Testspecifikation skrivs    |Testspecifikation med testfall skrivs  |Avklarad   |5          |3          |
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
@@ -26,6 +26,6 @@ Syftet med denna iteration är fortfarande att komma ikapp med det som redan bor
 |3 - Implementera stridssystemet |Påbörja implementationen av stridssys. |Ej påbörjad|3          |           |
 |3 - Koppla upp appen            |Koppla upp appen mot databasen         |Avklarad   |5          |7          |
 |3 - Arbeta mer på databasen     |Lägg till SPs som glömts bort innan    |Avklarad   |1          |1          |
-|                                |                                       |Summa      |           |           |
+|                                |                                       |Summa      |           |17         |
 |                                |                |Tid sedan föregående iteration    |           |24         |
-|                                |                        |Tid totalt i projektet    |           |           |
+|                                |                        |Tid totalt i projektet    |           |41         |
