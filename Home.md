@@ -2,8 +2,7 @@
 * [Projektvision](Projektvision)
 * [Kravspecifikation (Project Backlog)](Kravspecifikation-(Project-Backlog))
 * Prototyper
-* Projektplan (frivillig)
-* Risklista (frivillig)
+* [Högriskkrav](Hogriskkrav)
 * [Ordlista](Ordlista)
 
 ## Iterationsplaner (Sprint Backlogs)
