@@ -21,10 +21,23 @@ En kombattant ger upp striden ifall:
 
 Därefter är attacken slut och nästa kombattant i listan gör sin attack på samma sätt. Rundan tar slut efter att alla kombattanter i listan har attackerat minst en gång eller gett upp striden. Därefter börjar nästa runda. Striden avslutas när det bara finns kombattanter kvar i ett lag.
 
-**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten bestäms innan strid och kan till exempel vara guldmynt eller vissa fall även utrustning.
+**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten bestäms innan strid och kan till exempel vara guldmynt eller vissa fall även utrustning. Alla karaktärer som överlevde striden får dessutom erfarenhetspoäng, oavsett om karaktären gav upp striden och när detta hände. Erfarenheten beräknas genom formeln:
+
+X = Förlorarens level
+Y = Vinnarens level
+((20+X*X*X)/2)*(X/Y)
+
+För att undvika att systemet utnyttjas kommer en gräns på att man enbart kan erfarenhet för att få en level per strid sättas in.
 
 **Övrigt -** Under hela striden skall en stridslogg skrivas. Stridsloggen skall på ett beskrivande sett beskriva vad som sker i striden. Information om vem som skadades i en attack och hur mycket sparas separat.
 
 Ett inlägg i stridsloggen som beskriver en attack med motattack skulle till exempel kunna vara: "Kalle svingar sitt svärd i en vid båge mot Svens riktning men Sven lyckas undvika attacken. Kalle var dock beredd på det och försöker attackera Sven igen, och lyckas! Sven skadas hårt". 
+
+För att räkna ut en karaktärs level används formeln:
+
+X = Nuvarande level
+(X*25)+(X*25)*1.1
+
+Exempel: Om du är level 1 så behöver du 52.5 (52)xp för att uppnå level 2. Från level 2 behöver du 105xp totalt för att uppnå level 3. XP sparas mellan nivåerna.
 
 Om en motattack misslyckas skrivs den inte med i stridsloggen alls. 
