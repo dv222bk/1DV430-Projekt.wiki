@@ -24,7 +24,7 @@ En kombattant ger upp striden ifall:
 
 Därefter är attacken slut och nästa kombattant i listan gör sin attack på samma sätt. Rundan tar slut efter att alla kombattanter i listan har attackerat minst en gång eller gett upp striden. Därefter börjar nästa runda. Striden avslutas när det bara finns kombattanter kvar i ett lag.
 
-**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten består av guldmynt och räknas ut genom formeln:
+**Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten består av guldmynt och delas lika mellan alla överlevande kombattanter i lager. Guldmängden räknas ut genom formeln:
 
 X = Förlorarens level
 
@@ -32,7 +32,7 @@ Z = Slumptal mellan 1-10
 
 3+(X*Z)
 
-. Alla karaktärer som överlevde striden i det vinnande laget får dessutom erfarenhetspoäng, oavsett om karaktären gav upp striden och när detta hände. Erfarenheten beräknas genom formeln:
+Alla karaktärer som överlevde striden i det vinnande laget får dessutom erfarenhetspoäng, oavsett om karaktären gav upp striden och när detta hände. Erfarenheten beräknas genom formeln:
 
 X = Förlorarens level
 
