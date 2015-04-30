@@ -32,6 +32,7 @@ Z = Slumptal mellan 1-10
 
 X = Förlorarens level
 Y = Vinnarens level
+
 ((20+X*X*X)/2)*(X/Y)
 
 För att undvika att systemet utnyttjas kommer en gräns på att man enbart kan erfarenhet för att få en level per strid sättas in.
@@ -43,6 +44,7 @@ Ett inlägg i stridsloggen som beskriver en attack med motattack skulle till exe
 För att räkna ut en karaktärs level används formeln:
 
 X = Nuvarande level
+
 (X*25)+(X*25)*1.1
 
 Exempel: Om du är level 1 så behöver du 52.5 (52)xp för att uppnå level 2. Från level 2 behöver du 105xp totalt för att uppnå level 3. XP sparas mellan nivåerna.
