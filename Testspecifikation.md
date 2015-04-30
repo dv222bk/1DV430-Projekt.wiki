@@ -8,7 +8,7 @@ Det som skall testas i applikationen är stridssystemet. Nedan följer en beskri
 
 Om siffran anfallaren får är högre än försvararen träffar attacken. Om siffran anfallaren får är lägre undviker/blockerar försvararen attacken. Om siffran anfallaren får är hälften så stor som försvararens siffra eller mindre så missar attacken.
 
-Därefter, om attacken träffar försvararen, så tilldelas försvararen skada. Skadan beräknas genom anfallarens vapenskada + dennes styrka / 2. Skadan minskas med försvararens rustning + dennes styrka / 4. Om skada tilldelas kan skadan inte vara mindre än 1.
+Därefter, om attacken träffar försvararen, så tilldelas försvararen skada. Skadan beräknas genom ett slumptal mellan anfallarens vapenskada och vapenskadan + dennes styrka / 2. Skadan minskas med ett slumptal mellan försvararens rustning och rustning + dennes styrka / 4. Om skada tilldelas kan skadan inte vara mindre än 1.
 
 **Strid: Motattack -** Om attacken undviks/blockeras får anfallaren en ny chans att attackera, en så kallad "motattack". Anfallaren får då ett nytt nummer med hjälp av träffsäkerhet + undvika. Försvararen använder då sin snabbhet + undvika för att undvika den här attacken. En siffra för både anfallaren och försvararen tilldelas precis som vid en vanlig attack. Om den första attacken missar sitt mål så får istället försvararen en chans att göra en motattack mot anfallaren. Både försvararen och anfallaren använder då in träffsäkerhet + undvika. En motattack gör hälften av skadan en vanlig attack skulle gjort.
 
