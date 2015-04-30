@@ -15,8 +15,11 @@ Därefter, om attacken träffar försvararen, så tilldelas försvararen skada. 
 **Strid: Efter attack-** Efter att anfallarens attack är slutförd så förlorar alla som var inblandade i striden 1 uthållighetspoäng. Därefter så görs en koll ifall någon i attacken ger upp striden. 
 
 En kombattant ger upp striden ifall:
+
 1. Kombattanten får slut på uthållighetspoäng
+
 2. Kombattanten har mindre än 15% hälsa kvar
+
 3. Kombattanten dör (får slut på livspoäng)
 
 Därefter är attacken slut och nästa kombattant i listan gör sin attack på samma sätt. Rundan tar slut efter att alla kombattanter i listan har attackerat minst en gång eller gett upp striden. Därefter börjar nästa runda. Striden avslutas när det bara finns kombattanter kvar i ett lag.
