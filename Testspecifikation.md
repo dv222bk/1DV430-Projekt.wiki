@@ -24,6 +24,7 @@ Därefter är attacken slut och nästa kombattant i listan gör sin attack på s
 **Efter strid -** När striden är slut så får alla kombattanter i det vinnande laget dela på vinstpotten. Vinstpotten består av guldmynt och räknas ut genom formeln:
 
 X = Förlorarens level
+
 Z = Slumptal mellan 1-10
 
 3+(X*Z)
@@ -31,6 +32,7 @@ Z = Slumptal mellan 1-10
 . Alla karaktärer som överlevde striden i det vinnande laget får dessutom erfarenhetspoäng, oavsett om karaktären gav upp striden och när detta hände. Erfarenheten beräknas genom formeln:
 
 X = Förlorarens level
+
 Y = Vinnarens level
 
 ((20+X*X*X)/2)*(X/Y)
