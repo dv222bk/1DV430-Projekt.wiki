@@ -15,7 +15,7 @@
 |4 |Skapa och underhålla en ordlista       |5   |Dokumentation|Pågående   |
 |5 |Undersök tekniker                      |1   |Dokumentation|Pågående   |
 |6 |Skapa prototyper                       |2   |Dokumentation|Avklarad   |
-|7 |Skriva högriskkrav                     |1   |Dokumentation|Ej påbörjat|
+|7 |Skriva högriskkrav                     |1   |Dokumentation|Pågående   |
 |8 |Skriva testspecifikation               |2   |Dokumentation|Avklarad   |
 |9 |Skriva systemtest & testrapport        |1   |Dokumentation|Ej påbörjat|
 |10|Skapa Databasstrukturprototyp          |2   |Databasen    |Avklarad   |
@@ -24,7 +24,7 @@
 |13|Skapa ASP.NET grund                    |2   |Programmering|Avklarad   |
 |14|Skapa applikationens framsida          |2   |Programmering|Ej påbörjat|
 |15|Skapa karaktärssida                    |2   |Programmering|Ej påbörjat|
-|16|Implementera stridssystem              |2   |Programmering|Ej påbörjat|
+|16|Implementera stridssystem              |2   |Programmering|Pågående   |
 |17|Implementera inloggning                |2   |Programmering|Ej påbörjat|
 |18|Implementera chattfunktion             |3   |Programmering|Ej påbörjat|
 |19|Skapa leaderboard                      |4   |Programmering|Ej påbörjat|
@@ -35,4 +35,4 @@
 |24|Skapa torgfunktionalitet               |4   |Programmering|Ej påbörjat|
 |25|Genomföra enhetstester                 |2   |Programmering|Ej påbörjat|
 |26|Fyll databasen med data                |2   |Databasen    |Ej påbörjat|
-|27|Koppla upp appen mot databasen         |2   |Programmering|Ej påbörjat|
+|27|Koppla upp appen mot databasen         |2   |Programmering|Pågående   |
