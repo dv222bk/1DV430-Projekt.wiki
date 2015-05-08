@@ -16,7 +16,8 @@ Syftet med den här iterationen är att komma ikapp föregående iterationer. Ja
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
 |2 - Förstasidan                 |Gör en första version av förstasidan   |Avklarad   |2.5        |1          |
-|2 - Karaktärsidan               |Gör en första version av karaktärsidan |Påbörjad   |5          |1          |
+|2 - Karaktärsidan               |Gör en första version av karaktärsidan |Påbörjad   |3          |2.5        |
+|2 - Skapa karaktär-funktion     |Man skall kunna skapa en karaktär      |Påbörjad   |4          |3          |
 |3 - Enhetstesta stridssystemet  |Enhetstesta stridssystemet och fixa fel|Ej påbörjad|5          |           |
 |3 - Skapa login-funktion        |Användare ska kunna logga in på sidan  |Avklarad   |4          |2.5        |
 |3 - Skapa användare-funktion    |Man skall kunna registrera sig på sidan|Avklarad   |1          |1          |
