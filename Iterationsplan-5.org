@@ -23,6 +23,6 @@ Syftet med den här iterationen är att komma ikapp föregående iterationer. Ja
 |3 - Skapa login-funktion        |Användare ska kunna logga in på sidan  |Avklarad   |4          |2.5        |
 |3 - Skapa användare-funktion    |Man skall kunna registrera sig på sidan|Avklarad   |1          |1          |
 |3 - Implementera stridssystemet |Påbörja implementationen av stridssys. |Ej påbörjad|3          |           |
-|                                |                                       |Summa      |           |           |
+|                                |                                       |Summa      |           |14.5       |
 |                                |                |Tid sedan föregående iteration    |           |58.5       |
-|                                |                        |Tid totalt i projektet    |           |           |
+|                                |                        |Tid totalt i projektet    |           |73.0       |
