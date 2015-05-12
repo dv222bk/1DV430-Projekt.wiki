@@ -14,8 +14,7 @@ Syftet med den här iterationen är att bli klar med webbplats grunden. Med grun
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
-|2 - Skapa karaktär-funktion     |Man skall kunna skapa en karaktär      |Påbörjad   |2          |           |
-|2 - Ta bort karaktär-funktion   |Man skall kunna radera en karaktär     |Påbörjad   |2          |           |
+|2 - Skapa karaktär-funktion     |Man skall kunna skapa en karaktär      |Avklarad   |2          |2          |
 |3 - Enhetstesta stridssystemet  |Enhetstesta stridssystemet och fixa fel|Avklarad   |5          |5          |
 |3 - Implementera stridssystemet |Implementationen av stridssys.         |Ej påbörjad|6          |           |
 |6 - Auto uppdatera karaktär     |Karaktärers LP/SP ska uppdateras auto. |Avklarad   |2          |0.5        |
