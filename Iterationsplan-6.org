@@ -21,7 +21,7 @@ Syftet med den här iterationen är att bli klar med webbplats grunden. Med grun
 |6 - Auto uppdatera karaktär     |Karaktärers LP/SP ska uppdateras auto. |Avklarad   |2          |0.5        |
 |6 - Kritisk granskning av tid   |Planera om arbetet efter rest. tid     |Ej påbörjad|2          |           |
 |6 - Ändra biografi Karaktär     |Man ska kunna ändra karakt. biografi   |Ej påbörjad|2          |           |
-|6 - Fyll databasen              |Fyll databasen med monster/equipments  |Påbörjad   |3          |0.5        |
+|6 - Fyll databasen              |Fyll databasen med monster/equipments  |Avklarad   |2          |1.5        |
 |6 - Bättre uträkning stridss.   |Stridss. ska använda eq. i uträkningar |Avklarad   |0.5        |0.5        |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |73.0       |
