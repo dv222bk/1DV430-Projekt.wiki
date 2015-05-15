@@ -25,6 +25,7 @@ Syftet med den här iterationen är att bli klar med webbplats grunden. Med grun
 |6 - Fyll databasen              |Fyll databasen med monster/equipments  |Avklarad   |2          |1.5        |
 |6 - Bättre uträkning stridss.   |Stridss. ska använda eq. i uträkningar |Avklarad   |0.5        |0.5        |
 |6 - Implementera topplista      |Topplistan skall vara implementerad    |Avklarad   |5          |3          |
+|6 - Andras karaktärer           |Man skall kunna se andras karaktärer   |Ej påbörjad|3          |           |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |73.0       |
 |                                |                        |Tid totalt i projektet    |           |           |
