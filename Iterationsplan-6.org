@@ -27,6 +27,7 @@ Syftet med den här iterationen är att bli klar med webbplats grunden. Med grun
 |6 - Implementera topplista      |Topplistan skall vara implementerad    |Avklarad   |5          |3          |
 |6 - Andras karaktärer           |Man skall kunna se andras karaktärer   |Avklarad   |3          |2          |
 |6 - Karaktärsdöd                |Karaktärer skall kunna dö              |Avklarad   |0.5        |0.5        |
+|6 - Torg funktion               |Karaktärer skall kunna köpa utrustning |Avklarad   |3          |5          |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |73.0       |
 |                                |                        |Tid totalt i projektet    |           |           |
