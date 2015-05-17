@@ -18,7 +18,7 @@ En kombattant ger upp striden ifall:
 
 1. Kombattanten får slut på uthållighetspoäng
 
-2. Kombattanten har mindre än 15% hälsa kvar
+2. Kombattanten har mindre än angivet procentuell del av maxlivspoäng kvar
 
 3. Kombattanten dör (får slut på livspoäng)
 
