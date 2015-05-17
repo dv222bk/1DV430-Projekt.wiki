@@ -1,0 +1,41 @@
+** Iterationsplan v21
+*** Analys av föregående iteration
+Det här har varit en av de mesta produktiva iterationerna hittills. Mycket tack vare att arbetet för det mesta använt material skapat i föregående iterationer. Oavsett, så har mer tid än tidigare lagts på den här iterationen och resultatet syns! Jag hann mycket mer än jag trodde att jag skulle och resultatet blev mycket bra!
+
+*** Kritisk granskning av resterande tid
+Eftersom det nu bara återstår två iterationer innan projektet anses vara avslutat, så måste jag göra en kritisk granskning av den resterande tiden i projektet. Även fast föregående iteration gick över förväntan så ligger jag fortfarande efter min ursprungliga planering. Tiden har därför kommit att, tråkigt nog, inse att jag inte har tid att göra allt det jag vill göra.
+
+Det som finns kvar att göra (i stora drag):
+* Inventory för karaktärer, där karaktären kan se vad den äger samt välja att använda vapen, rustning och sköld.
+* Chatfunktion fär användare på webbplatsen kan chatta med varandra.
+* CSS för webbplatsen.
+* Bildmaterial.
+* Skriva testrapport
+* Färdigställa dokumentationen
+* Övriga projektkrav (så som demonstration film och etc).
+
+Av ovanstående så är övriga projektkrav, färdigställning av dokumentationen, testrapport, css och bildmaterial självklarheter som alla är krav för att projektet ens ska godkännas. Det som inte är det är dock ägodelshanteraren för karaktären samt chatfunktionaliteten. 
+
+Då jag i förra iterationen lyckades skapa torgfunktionalitet till webbplatsen så känns det som om att en ägodelshanterare är ett måste. Det ter sig ju rätt konstigt att ha en funktion där man kan köpa saker till sin karaktär utan att man kan se på dom senare. Chatten känns icke-nödvändig dock, då den inte direkt känns som en "grundfunktion" av webbplatsen. Jag kommer därför ta bort chatten ur planeringen och fokusera på resten av punkterna istället. Om jag har tid över när jag gjort allt annat kommer jag göra en bedömning om en chatfunktion är genomförbar med resterande tid.
+
+Sammanfattningsvis så kommer jag inte längre räkna chatfunktionaliteten som ett grundkrav på webbplatsen. Endast om tid finns över i slutet av projektet kommer jag lägga tid på denna funktionalitet.
+
+*** Tidsrapport
+[[tidsrapport-iteration-6][Tidsrapport för iteration 6]]
+
+*** Mål
+Målet med den här iterationen är att börja färdigställa webbplatsen. Jag kommer lägga största fokus på CSS och försöka få färdigt så mycket som möjligt inför nästa iteration då jag på den iterationen kommer behöva tid till annat arbete. Jag kommer dock börja med att implementera ägodelsfunktionaliteten så att webbplatsen är helt färdig innan CSS börjar trilla in. Helst blir jag faktiskt klar med webbplatsen den här iterationen men man ska inte hoppas för mycket. Det blir helt klart en slutspurt och jag hoppas att jag hinner i tid innan tiden tar slut!
+
+|Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
+|--------------------------------|---------------------------------------|-----------|-----------|-----------|
+|1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
+|1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
+|7 - Implementera ägodelar       |Karaktärer skall kunna se/anv. ägodelar|Ej påbörjad|4          |           |
+|7 - CSS Typografi               |Skapa typografiska regler i CSS        |Ej påbörjad|5          |           |
+|7 - CSS Layout Mobil            |Skapa en mobillayout i CSS             |Ej påbörjad|5          |           |
+|7 - CSS Layout Desktop          |Skapa en desktoplayour i CSS           |Ej påbörjad|5          |           |
+|7 - Estetiska element           |Skapa bild material för webbplatsen    |Ej påbörjad|5          |           |
+|7 - Aktivera ErrorPage          |Skapa och aktivera errorpage           |Ej påbörjad|0.5        |           |
+|                                |                                       |Summa      |           |           |
+|                                |                |Tid sedan föregående iteration    |           |102.0      |
+|                                |                        |Tid totalt i projektet    |           |           |
