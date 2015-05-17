@@ -6,13 +6,13 @@ Det här har varit en av de mesta produktiva iterationerna hittills. Mycket tack
 Eftersom det nu bara återstår två iterationer innan projektet anses vara avslutat, så måste jag göra en kritisk granskning av den resterande tiden i projektet. Även fast föregående iteration gick över förväntan så ligger jag fortfarande efter min ursprungliga planering. Tiden har därför kommit att, tråkigt nog, inse att jag inte har tid att göra allt det jag vill göra.
 
 Det som finns kvar att göra (i stora drag):
-* Inventory för karaktärer, där karaktären kan se vad den äger samt välja att använda vapen, rustning och sköld.
-* Chatfunktion fär användare på webbplatsen kan chatta med varandra.
-* CSS för webbplatsen.
-* Bildmaterial.
-* Skriva testrapport
-* Färdigställa dokumentationen
-* Övriga projektkrav (så som demonstration film och etc).
++ Inventory för karaktärer, där karaktären kan se vad den äger samt välja att använda vapen, rustning och sköld.
++ Chatfunktion där användare på webbplatsen kan chatta med varandra.
++ CSS för webbplatsen.
++ Bildmaterial.
++ Skriva testrapport.
++ Färdigställa dokumentationen.
++ Övriga projektkrav (så som demonstration film och etc).
 
 Av ovanstående så är övriga projektkrav, färdigställning av dokumentationen, testrapport, css och bildmaterial självklarheter som alla är krav för att projektet ens ska godkännas. Det som inte är det är dock ägodelshanteraren för karaktären samt chatfunktionaliteten. 
 
