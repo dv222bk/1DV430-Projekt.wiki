@@ -30,7 +30,7 @@ Målet med den här iterationen är att börja färdigställa webbplatsen. Jag k
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
-|7 - Implementera ägodelar       |Karaktärer skall kunna se/anv. ägodelar|Ej påbörjad|4          |           |
+|7 - Implementera ägodelar       |Karaktärer skall kunna se/anv. ägodelar|Avklarad   |4          |4          |
 |7 - CSS Typografi               |Skapa typografiska regler i CSS        |Ej påbörjad|5          |           |
 |7 - CSS Layout Mobil            |Skapa en mobillayout i CSS             |Ej påbörjad|5          |           |
 |7 - CSS Layout Desktop          |Skapa en desktoplayour i CSS           |Ej påbörjad|5          |           |
