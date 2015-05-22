@@ -36,6 +36,7 @@ Målet med den här iterationen är att börja färdigställa webbplatsen. Jag k
 |7 - Estetiska element           |Skapa bild material för webbplatsen    |Påbörjad   |5          |1          |
 |7 - Aktivera ErrorPage          |Skapa och aktivera errorpage           |Avklarad   |0.5        |0.5        |
 |7 - Stridslag                   |Gör så man kan se lagen i strid        |Avklarad   |1          |1.5        |
+|7 - Uppladdning 1               |Ladda upp sidan efter mobillayout      |Avklarad   |0.5        |1          |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |102.0      |
 |                                |                        |Tid totalt i projektet    |           |           |
