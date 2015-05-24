@@ -1,7 +1,6 @@
 * Postmortem - Slutrapport
 * [Projektvision](Projektvision)
 * [Kravspecifikation (Project Backlog)](Kravspecifikation-(Project-Backlog))
-* Prototyper
 * [Högriskkrav](Hogriskkrav)
 * [Ordlista](Ordlista)
 
@@ -14,7 +13,7 @@
 * [Iteration 5](Iterationsplan-5)
 * [Iteration 6](Iterationsplan-6)
 * [Iteration 7](Iterationsplan-7)
-* Iteration 8
+* [Iteration 8](Iterationsplan-8)
 
 ## Tidsrapporter
 * [Tidsrapport Iteration -1](Tidsrapport-iteration-minus1)
@@ -25,7 +24,7 @@
 * [Tidsrapport Iteration 4](Tidsrapport-iteration-4)
 * [Tidsrapport Iteration 5](Tidsrapport-iteration-5)
 * [Tidsrapport Iteration 6](Tidsrapport-iteration-6)
-* Tidsrapport Iteration 7
+* [Tidsrapport Iteration 7](Tidsrapport-iteration-7)
 * Tidsrapport Iteration 8
 
 ## Testning
@@ -33,8 +32,7 @@
 * Testrapport
 
 ## Applikationen
-* Källkod
+* [Källkod](https://github.com/1dv430/dv222bk-project)
 * [Körbar version av applikationen](http://vhost9.lnu.se:20081/1dv430/dv222bk)
-* Arkitektur och systemdesign
 * Databasstruktur
 * Demonstrationsfilm
