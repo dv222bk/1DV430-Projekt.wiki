@@ -13,7 +13,7 @@ Målet med den här iterationen är att avsluta arbetet med projektet. Jag ska g
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
 |7 - Innehåll: Framsida          |Lägg till innehåll på framsidan        |Ej påbörjad|0.5        |           |
-|8 - Post-mortem                 |Skriva post-mortem                     |Ej påbörjad|2          |           |
+|8 - Postmortem                  |Skriva postmortem                      |Ej påbörjad|2          |           |
 |8 - Demofilm                    |Skapa en demofilm för webbplatsen      |Ej påbörjad|5          |           |
 |8 - Presentation                |Skapa en pdf presentation              |Ej påbörjad|3          |           |
 |8 - Dokumentation Avslut        |Färdigställ dokumentationen            |Ej påbörjad|5          |           |
