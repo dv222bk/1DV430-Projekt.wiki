@@ -1,4 +1,4 @@
-Det som skall testas i applikationen är stridssystemet. Nedan följer en beskrivning av hur stridssystemet skall fungera.
+Det som skall testas i applikationen är stridssystemet. Nedan följer en beskrivning av hur stridssystemet skall fungera. Testerna görs med C# Unit testing.
 
 **Inför strid -** Ett obegränsat antal kombattanter skall kunna strida mot varandra i ett obegränsat antal lag. Kombattanter i samma lag kan inte attackera varandra.
 
