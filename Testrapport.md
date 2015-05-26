@@ -2,9 +2,9 @@
 
 **Testversion:** v1.0
 
-**Systemtest:** Samtliga
+**Systemtest:** C# Unit Test
 
-**Testmiljö:** Slutprodukt
+**Testmiljö:** Slutprodukt, strid
 
 **Testfall:**
 
