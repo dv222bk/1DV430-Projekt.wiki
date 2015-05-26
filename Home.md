@@ -29,7 +29,7 @@
 
 ## Testning
 * [Testspecifikation](Testspecifikation)
-* Testrapport
+* [Testrapport](Testrapport)
 
 ## Applikationen
 * [Källkod](https://github.com/1dv430/dv222bk-project)
