@@ -17,7 +17,7 @@
 |6 |Skapa prototyper                       |2   |Dokumentation|Avklarad   |
 |7 |Skriva högriskkrav                     |1   |Dokumentation|Avklarad   |
 |8 |Skriva testspecifikation               |2   |Dokumentation|Avklarad   |
-|9 |Skriva systemtest & testrapport        |1   |Dokumentation|Ej påbörjat|
+|9 |Skriva systemtest & testrapport        |1   |Dokumentation|Avklarad   |
 |10|Skapa Databasstrukturprototyp          |2   |Databasen    |Avklarad   |
 |11|Implementera Databasstruktur           |2   |Databasen    |Avklarad   |
 |12|Färdigställ databasen                  |2   |Databasen    |Avklarad   |
