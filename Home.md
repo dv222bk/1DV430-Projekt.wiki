@@ -34,5 +34,4 @@
 ## Applikationen
 * [Källkod](https://github.com/1dv430/dv222bk-project)
 * [Körbar version av applikationen](http://vhost9.lnu.se:20081/1dv430/dv222bk)
-* Databasstruktur
 * Demonstrationsfilm
