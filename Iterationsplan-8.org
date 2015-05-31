@@ -1,4 +1,4 @@
-** Iterationsplan v22
+** Iterationsplan v22 & v23
 *** Analys av föregående iteration
 Den här iterationen flöt på bra. CSS må vara ett enkelt språk att skriva men det är fruktansvärt svårt att få bra! Jag gjorde i princip klart resten av arbetet med webbplatsen och nu återstår (i princip) bara arbetet runt omkring kvar. Jag säger "i princip" eftersom buggar alltid kan uppstå och jag kan ha tid över efter jag gjort det andra vilket jag möjligen skulle kunna använda för att arbeta lite mer med webbplatsen. Det ända jag har kvar som jag måste få klart innan projektet är slut är att lägga in lite text på startsidan. Förutom det är, inom projektets ramar, webbplatsen färdig
 
