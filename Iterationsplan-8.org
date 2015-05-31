@@ -11,14 +11,14 @@ Målet med den här iterationen är att avsluta arbetet med projektet. Jag ska g
 |Krav                            |Uppgift                                |Status     |Skattad tid|Verklig tid|
 |--------------------------------|---------------------------------------|-----------|-----------|-----------|
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs      |Avklarad   |5          |1          |
-|1 - Finslipning dokumentation   |Dokumentationen finslipas              |Ej påbörjad|1          |           |
+|1 - Finslipning dokumentation   |Dokumentationen finslipas              |Avklarad   |1          |1          |
 |7 - Innehåll: Framsida          |Lägg till innehåll på framsidan        |Avklarad   |0.5        |0.5        |
 |8 - CSS Klart                   |Färdig med all CSS                     |Avklarad   |1          |2          |
 |8 - Kodförbättring              |Förbättra koden i Battle.cs            |Avklarad   |0.5        |0.5        |
 |8 - Postmortem                  |Skriva postmortem                      |Avklarad   |4          |3          |
 |8 - Slutrapport gränssnitt      |Skriva slutrapport för gränssnittsut.  |Ej påbörjad|3          |           |
 |8 - Demofilm                    |Skapa en demofilm för webbplatsen      |Ej påbörjad|5          |           |
-|8 - Presentation                |Skapa en powerpoint presentation       |Ej påbörjad|5          |           |
+|8 - Presentation                |Skapa en powerpoint presentation       |Påbörjad   |5          |1          |
 |8 - Dokumentation Avslut        |Färdigställ dokumentationen            |Ej påbörjad|5          |           |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |130.0      |
