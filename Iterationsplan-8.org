@@ -18,7 +18,7 @@ Målet med den här iterationen är att avsluta arbetet med projektet. Jag ska g
 |8 - Postmortem                  |Skriva postmortem                      |Avklarad   |4          |3          |
 |8 - Slutrapport gränssnitt      |Skriva slutrapport för gränssnittsut.  |Ej påbörjad|3          |           |
 |8 - Demofilm                    |Skapa en demofilm för webbplatsen      |Ej påbörjad|5          |           |
-|8 - Presentation                |Skapa en powerpoint presentation       |Påbörjad   |5          |1          |
+|8 - Presentation                |Skapa en powerpoint presentation       |Påbörjad   |5          |4.5        |
 |8 - Dokumentation Avslut        |Färdigställ dokumentationen            |Ej påbörjad|5          |           |
 |                                |                                       |Summa      |           |           |
 |                                |                |Tid sedan föregående iteration    |           |130.0      |
