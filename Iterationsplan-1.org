@@ -18,6 +18,6 @@ Syftet med denna iteration är, för det första, att komma ikapp med det som in
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs       |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas               |Ej påbörjad|1          |           |
 |1 - Implementationen fortsätter |Planera & påbörja imp. Databas          |Ej påbörjad|15         |           |
-|                                |                                        |Summa      |           |           |
-|                                |                |Tid sedan föregående iteration     |           |           |
-|                                |                        |Tid totalt i projektet     |           |           |
+|                                |                                        |Summa      |           |0          |
+|                                |                |Tid sedan föregående iteration     |           |0          |
+|                                |                        |Tid totalt i projektet     |           |0          |
