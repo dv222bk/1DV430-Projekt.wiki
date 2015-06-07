@@ -10,9 +10,9 @@ Syftet med denna iterationen är att fortsätta förbereda arbetet med webbplats
 
 |Krav                            |Uppgift                                 |Status     |Skattad tid|Verklig tid|
 |--------------------------------|----------------------------------------|-----------|-----------|-----------|
-|0 - Projektvisionen färdigställs|Resten av projektvisionen skrivs färdigt|Ej påbörjad|3          |           |
+|0 - Projektvisionen färdigställs|Resten av projektvisionen skrivs färdigt|Avklarad   |3          |2          |
 |0 - Kravspecifikationen påbörjas|En del av kravspecifikationen skrivs    |Ej påbörjad|3          |           |
 |0 - Implementationen påbörjas   |Teknik undersöks, prototyp(er) skapas   |Ej påbörjad|10         |           |
-|                                |                                        |Summa      |           |0          |
+|                                |                                        |Summa      |           |2          |
 |                                |                |Tid sedan föregående iteration     |           |7          |
-|                                |                        |Tid totalt i projektet     |           |0          |
+|                                |                        |Tid totalt i projektet     |           |9          |
