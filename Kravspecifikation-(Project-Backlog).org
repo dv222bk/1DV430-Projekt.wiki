@@ -9,10 +9,10 @@
 
 |ID|Beskrivning                            |Prio|Kategori     |Status     |
 |--|---------------------------------------|----|-------------|-----------|
-|1 |Skapa och underhålla wiki för projektet|1   |Dokumentation|Pågående   |
-|2 |Skapa och underhålla projektvisionen   |1   |Dokumentation|Pågående   |
-|3 |Skapa och underhålla kravspecifikation |1   |Dokumentation|Pågående   |
-|4 |Skapa och underhålla en ordlista       |5   |Dokumentation|Pågående   |
+|1 |Skapa och underhålla wiki för projektet|1   |Dokumentation|Avklarad   |
+|2 |Skapa och underhålla projektvisionen   |1   |Dokumentation|Avklarad   |
+|3 |Skapa och underhålla kravspecifikation |1   |Dokumentation|Avklarad   |
+|4 |Skapa och underhålla en ordlista       |5   |Dokumentation|Avklarad   |
 |5 |Undersök tekniker                      |1   |Dokumentation|Avklarad   |
 |6 |Skapa prototyper                       |2   |Dokumentation|Avklarad   |
 |7 |Skriva högriskkrav                     |1   |Dokumentation|Avklarad   |
@@ -30,8 +30,8 @@
 |19|Skapa leaderboard                      |4   |Programmering|Avklarad   |
 |20|Skapa CSS för applikationen            |2   |Programmering|Avklarad   |
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Avklarad   |
-|22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Pågående   |
-|23|Skapa demonstrationsfilm               |2   |Dokumentation|Ej påbörjat|
+|22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Avklarad   |
+|23|Skapa demonstrationsfilm               |2   |Dokumentation|Avklarad   |
 |24|Skapa torgfunktionalitet               |4   |Programmering|Avklarad   |
 |25|Genomföra enhetstester                 |2   |Programmering|Avklarad   |
 |26|Fyll databasen med data                |2   |Databasen    |Avklarad   |
