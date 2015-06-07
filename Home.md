@@ -26,7 +26,7 @@
 * [Tidsrapport Iteration 5](Tidsrapport-iteration-5)
 * [Tidsrapport Iteration 6](Tidsrapport-iteration-6)
 * [Tidsrapport Iteration 7](Tidsrapport-iteration-7)
-* Tidsrapport Iteration 8
+* [Tidsrapport Iteration 8](Tidsrapport-iteration-8)
 
 ## Testning
 * [Testspecifikation](Testspecifikation)
