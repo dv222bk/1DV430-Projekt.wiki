@@ -27,7 +27,7 @@
 |16|Implementera stridssystem              |2   |Programmering|Avklarad   |
 |17|Implementera inloggning                |2   |Programmering|Avklarad   |
 |18|Implementera chattfunktion             |3   |Programmering|Struket    |
-|19|Skapa leaderboard                      |4   |Programmering|Avklarad   |
+|19|Skapa topplista                        |4   |Programmering|Avklarad   |
 |20|Skapa CSS för applikationen            |2   |Programmering|Avklarad   |
 |21|Skriva och uppdatera iterationer       |1   |Dokumentation|Avklarad   |
 |22|Skriva och uppdatera tidsrapporter     |1   |Dokumentation|Avklarad   |
