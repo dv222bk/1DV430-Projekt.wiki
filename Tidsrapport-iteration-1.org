@@ -8,6 +8,6 @@
 |1 - Systemtest & Testrapport    |Systemtest och testrapport skrivs       |Ej påbörjad|5          |           |
 |1 - Finslipning dokumentation   |Dokumentationen finslipas               |Ej påbörjad|1          |           |
 |1 - Implementationen fortsätter |Planera & påbörja imp. Databas          |Ej påbörjad|15         |           |
-|                                |                                        |Summa      |44         |           |
+|                                |                                        |Summa      |44         |0          |
 |                                |                |Tid sedan föregående iteration     |25         |9          |
-|                                |                        |Tid totalt i projektet     |69         |           |
+|                                |                        |Tid totalt i projektet     |69         |0          |
