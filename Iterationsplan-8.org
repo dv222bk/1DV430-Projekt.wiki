@@ -20,6 +20,7 @@ Målet med den här iterationen är att avsluta arbetet med projektet. Jag ska g
 |8 - Demofilm                    |Skapa en demofilm för webbplatsen      |Avklarad   |2          |0.5        |
 |8 - Presentation                |Skapa en powerpoint presentation       |Avklarad   |5          |4.5        |
 |8 - Dokumentation Avslut        |Färdigställ dokumentationen            |Avklarad   |5          |4          |
-|                                |                                       |Summa      |           |           |
+|8 - Ta bort karaktär fix        |Fråg a. en extra gång innan k. tas bort|Avklarad   |0.5        |0.5        |
+|                                |                                       |Summa      |           |21.5       |
 |                                |                |Tid sedan föregående iteration    |           |130.0      |
-|                                |                        |Tid totalt i projektet    |           |           |
+|                                |                        |Tid totalt i projektet    |           |151.5      |
