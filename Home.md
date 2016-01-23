@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 * [Postmortem - Slutrapport](Postmortem)
 * [Ursprunglig Projektvision](Projektvision)
 * [Uppdaterad Projektvision](Uppdaterad-Projektvision)
@@ -38,5 +37,3 @@
 * [Körbar version av applikationen](http://vhost9.lnu.se:20081/1dv430/dv222bk)
 * [Demonstrationsfilm](https://www.youtube.com/watch?v=VGKDR_zfrOA)
 =======
-r
->>>>>>> 96f60c20a178e1e0df0d2d42720b7a024e3195f6
